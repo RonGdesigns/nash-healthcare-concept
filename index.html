@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Healthcare concept for Nash · work sample by Ron Green</title>
+<meta name="description" content="A concept rebuild of the Nash healthcare hero and custody chain, made with the Nash brand system, Google Flow and Blender. Work sample by Ron Green; not affiliated with Nash.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Host+Grotesk:wght@300..700&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <svg class="fx-defs" width="0" height="0" aria-hidden="true" focusable="false" style="position:absolute">
+    <filter id="jolt-split" x="-15%" y="-15%" width="130%" height="130%" color-interpolation-filters="sRGB">
+      <feComponentTransfer in="SourceAlpha" result="body"><feFuncA type="linear" slope="6" intercept="-4"/></feComponentTransfer>
+      <feOffset in="body" dx="3" result="redShape"/>
+      <feFlood class="jolt-red" style="flood-color: var(--jolt-red)" flood-opacity="0.85"/>
+      <feComposite in2="redShape" operator="in" result="red"/>
+      <feOffset in="body" dx="-3" result="blueShape"/>
+      <feFlood class="jolt-blue" style="flood-color: var(--jolt-blue)" flood-opacity="0.85"/>
+      <feComposite in2="blueShape" operator="in" result="blue"/>
+      <feGaussianBlur in="body" stdDeviation="14" result="haloShape"/>
+      <feFlood class="jolt-halo" style="flood-color: var(--chartreuse-50)" flood-opacity="0.55"/>
+      <feComposite in2="haloShape" operator="in" result="halo"/>
+      <feMerge><feMergeNode in="halo"/><feMergeNode in="red"/><feMergeNode in="blue"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </svg>
+
+<p class="concept-flag"><span>Concept work sample by Ron Green</span> <span>Not affiliated with Nash</span></p>
+
+<main>
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="hero-media" aria-hidden="true">
+      <canvas class="hero-trails"></canvas>
+      <video class="hero-video" muted loop playsinline preload="none"></video>
+      <div class="hero-scrim"></div>
+    </div>
+
+    <div class="hero-copy">
+      <p class="eyebrow">Healthcare</p>
+      <h1 id="hero-title"><span class="line">Every Rx out the door.</span> <span class="line">Every Rx accounted for.</span></h1>
+      <p class="hero-lede">Nash runs your pharmacy systems and delivery contracts as one operation. Credentials are checked before dispatch, temperatures stay on the record, and patient windows hold against real fleet capacity.</p>
+      <div class="hero-actions">
+        <a class="aurora-btn" href="#custody"><span>Talk to Nash</span></a>
+        <a class="ghost-btn" href="#custody">See the custody chain <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+
+    <dl class="instrument" aria-label="Live delivery readout, sample data">
+      <div><dt>Rx</dt><dd>order_4f2a</dd></div>
+      <div><dt>Band</dt><dd>2–8 °C</dd></div>
+      <div><dt>Now</dt><dd><span class="live-temp">4.1</span> °C</dd></div>
+      <div><dt>Window</dt><dd>13:30–15:00</dd></div>
+      <div><dt>Status</dt><dd><span class="badge badge-ok">OK</span></dd></div>
+    </dl>
+
+    <p class="media-note">Footage is a generated concept stand-in. Its prompt doubles as the shot list for a real shoot.</p>
+  </section>
+
+  <!-- CUSTODY CHAIN -->
+  <section class="custody" id="custody" aria-labelledby="custody-title">
+    <header class="custody-head">
+      <p class="eyebrow">Custody chain</p>
+      <h2 id="custody-title">Two signatures gate every refrigerated handoff. Nash watches everything in between.</h2>
+      <p class="custody-intro">One Rx, one Monday, from the pharmacy counter to the patient's door. Scroll through it.</p>
+    </header>
+
+    <div class="custody-body">
+      <div class="stage" aria-hidden="true">
+        <div class="stage-frame">
+          <canvas class="case-canvas" width="1000" height="1000"></canvas>
+          <img class="case-poster" src="assets/case/neutral/036.webp" alt="" width="1000" height="1000">
+        </div>
+        <div class="readout">
+          <p class="readout-label">Cooler temperature</p>
+          <p class="readout-temp"><span class="temp-value">4.0</span><span class="temp-unit">°C</span></p>
+          <div class="band" role="presentation">
+            <span class="band-safe"></span>
+            <span class="band-marker"></span>
+          </div>
+          <p class="band-scale"><span>0</span><span>2</span><span>8</span><span>12 °C</span></p>
+        </div>
+      </div>
+
+      <ol class="steps">
+        <li class="step" data-temp="4.0" data-state="ok">
+          <p class="step-time">Mon 08:42</p>
+          <h3>Rx dispensed</h3>
+          <p>The pharmacy system confirms the order and flags it for refrigerated handling. From here on, only couriers with active cold-chain capability can see the job.</p>
+          <p class="step-meta">PIS-confirmed · refrigerated handling</p>
+        </li>
+        <li class="step" data-temp="3.9" data-state="ok">
+          <p class="step-time">Mon 09:14</p>
+          <h3>Courier matched</h3>
+          <p>Nash checks credential, refrigeration capability, distance and live reliability for every eligible courier, then assigns the one that can hold the patient's window.</p>
+          <p class="step-meta">CRT-certified · refrigeration verified</p>
+        </li>
+        <li class="step" data-temp="3.9" data-state="ok">
+          <p class="step-time">Mon 09:30</p>
+          <h3>Pickup signed at the pharmacy</h3>
+          <p>First signature. The pharmacist signs off, the courier's ID is verified, and the cooler's first reading goes on the record.</p>
+          <p class="step-meta">pharmacist sign-off · ID-verified · 3.9 °C</p>
+        </li>
+        <li class="step" data-temp="7.6" data-state="watch">
+          <p class="step-time">Mon 11:40</p>
+          <h3>The cooler starts to drift</h3>
+          <p>Two stops in, the courier's cooler reads 7.6 °C and climbing. At this rate it crosses the 8 °C limit in about nine minutes, long before the patient's window opens.</p>
+          <p class="step-meta"><span class="badge badge-watch">Watch</span> 7.6 °C · rising 0.05 °C/min</p>
+        </li>
+        <li class="step step-nash" data-temp="4.4" data-state="nash">
+          <p class="step-time">Mon 11:41</p>
+          <h3>Nash reassigns the Rx</h3>
+          <p>Nash finds the next CRT-certified courier 0.6 miles away with a cooler at 3.8 °C, sets a handoff at the corner of Halsted and Fulton, and keeps the 13:30 window. Nobody had to make a call.</p>
+          <p class="step-meta"><span class="badge badge-nash">Nash signal</span> handoff 11:52 · window held</p>
+        </li>
+        <li class="step" data-temp="4.1" data-state="ok">
+          <p class="step-time">Mon 13:52</p>
+          <h3>Patient signed, photo logged</h3>
+          <p>Second signature. Delivered inside the window at 4.1 °C, with every handoff, reading and signature written back to the pharmacy system. The audit is already done.</p>
+          <p class="step-meta">ID-verified · PIS writeback · 4.1 °C</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- HOW IT WAS MADE -->
+  <section class="made" aria-labelledby="made-title">
+    <p class="eyebrow">Behind this concept</p>
+    <h2 id="made-title">The system first, then the page.</h2>
+    <div class="made-grid">
+      <article>
+        <h3>1. The brand as rules an agent can follow</h3>
+        <p>I rewrote nash.ai/brand as a skill file Claude reads before it touches a Nash page, with tokens, the Jolt spec, and prompt templates for photography, video and illustration. A small checker fails any build that puts chartreuse in body text, stats or hovers, uses an off-brand color or font, or lets the Jolt loop. This page passes it.</p>
+        <p class="made-file">brand-skill/nash-brand/SKILL.md · tokens.css · brand-check.mjs</p>
+      </article>
+      <article>
+        <h3>2. Photography that follows the photo rules</h3>
+        <p>The hero brief comes straight from the brand: the real world in motion, one sharp subject, a chartreuse signal box as the only saturated color, human scale inside a big system. I generated it in Google Flow as a stand-in. The prompt is written to double as a shot list for a real shoot at a customer pharmacy, because Nash is "fascinatingly real."</p>
+        <p class="made-file">flow/FLOW_PROMPTS_01.md · FLOW_PROMPTS_02.md · TAKES.md</p>
+      </article>
+      <article>
+        <h3>3. Materiality, made in Blender</h3>
+        <p>The cold-chain case is scripted in Blender: clear and frosted perspex, aluminum, amber glass. It renders in two states, everyday and "Nash acted," and turns as you scroll. Apart from the signal box in the footage, chartreuse appears at one moment on this page: when Nash reroutes the Rx. Even the eyebrow labels stay blue, so the flare means something when it fires.</p>
+        <p class="made-file">blender/build_rx_case.py</p>
+      </article>
+    </div>
+  </section>
+</main>
+
+<script src="app.js" defer></script>
+</body>
+</html>

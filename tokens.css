@@ -1,0 +1,37 @@
+/* Nash brand tokens, transcribed from nash.ai/brand (v1.0, 2026).
+   Concept work sample by Ron Green. Not an official Nash file. */
+:root {
+  /* Primary blue, 7 stops */
+  --blue-50: #F8FAFC;
+  --blue-100: #E5EDF6;
+  --blue-200: #B1C4DC;
+  --blue-300: #5A7498;
+  --blue-400: #314868;
+  --blue-500: #0B1F3A;
+  --blue-600: #01051E; /* Nash ink */
+
+  /* Nash Chartreuse: signal flare. Bright on dark, dark on light. */
+  --chartreuse-50: #C9FF00;
+  --chartreuse-200: #193000;
+
+  /* Jolt channel colors (aberration only, never as fills) */
+  --jolt-red: #FF2D55;
+  --jolt-blue: #2D7BFF;
+
+  /* Type */
+  --font-sans: "Host Grotesk", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, monospace;
+  --font-serif: "Instrument Serif", Georgia, serif;
+
+  /* Spacing: 4px base, 8 steps */
+  --space-xs: 4px;  --space-sm: 8px;  --space-md: 12px; --space-lg: 16px;
+  --space-xl: 24px; --space-2xl: 32px; --space-3xl: 48px; --space-4xl: 64px;
+
+  /* Radius */
+  --radius-sm: 4px; --radius-lg: 12px; --radius-xl: 16px; --radius-pill: 999px;
+
+  /* Motion */
+  --ease-out-quint: cubic-bezier(0.22, 1, 0.36, 1);
+  --jolt-duration: 550ms;
+  --jolt-offset: 3px;
+}
