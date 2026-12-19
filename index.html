@@ -7,6 +7,14 @@
 <link rel="icon" href="data:,">
 <title>Healthcare concept for Nash · work sample by Ron Green</title>
 <meta name="description" content="A concept rebuild of the Nash healthcare hero and custody chain, made with the Nash brand system, Google Flow and Blender. Work sample by Ron Green; not affiliated with Nash.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Healthcare concept for Nash · work sample by Ron Green">
+<meta property="og:description" content="The Nash healthcare hero and custody chain, rebuilt with AI on Nash's own brand system. Concept work sample; not affiliated with Nash.">
+<meta property="og:url" content="https://rongdesigns.github.io/nash-healthcare-concept/">
+<meta property="og:image" content="https://rongdesigns.github.io/nash-healthcare-concept/assets/process/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Host+Grotesk:wght@300..700&family=Instrument+Serif&display=swap">
@@ -30,7 +38,7 @@
     </filter>
   </svg>
 
-<p class="concept-flag"><span>Concept work sample by Ron Green</span> <span>Not affiliated with Nash</span></p>
+<p class="concept-flag"><span>Concept work sample by Ron Green · <a href="how-i-made-it.html">How I made it</a></span> <span>Not affiliated with Nash</span></p>
 
 <main>
   <!-- HERO -->
@@ -132,22 +140,31 @@
   <section class="made" aria-labelledby="made-title">
     <p class="eyebrow">Behind this concept</p>
     <h2 id="made-title">The system first, then the page.</h2>
+    <p class="made-intro">The brief was to take something from nash.ai and make it better with AI. I kept the healthcare page's copy and rebuilt how it tells the story, using the brand's own ideas for photography in motion, materiality and the Jolt.</p>
+    <div class="pair">
+      <figure><img src="assets/process/before.jpg" alt="The current nash.ai healthcare page: headline on the left, a still photo of pill bottles in a box on the right" width="1440" height="660" loading="lazy"><figcaption>nash.ai/healthcare today</figcaption></figure>
+      <figure><img src="assets/process/after.jpg" alt="This concept's hero: the same headline over footage of a courier at a night crosswalk with a chartreuse Rx box" width="1440" height="660" loading="lazy"><figcaption>This concept</figcaption></figure>
+    </div>
     <div class="made-grid">
       <article>
         <h3>1. The brand as rules an agent can follow</h3>
         <p>I rewrote nash.ai/brand as a skill file Claude reads before it touches a Nash page, with tokens, the Jolt spec, and prompt templates for photography, video and illustration. A small checker fails any build that puts chartreuse in body text, stats or hovers, uses an off-brand color or font, or lets the Jolt loop. This page passes it.</p>
-        <p class="made-file">brand-skill/nash-brand/SKILL.md · tokens.css · brand-check.mjs</p>
+        <p class="made-file"><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/SKILL.md">SKILL.md</a> · <a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/tokens.css">tokens.css</a> · <a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/brand-check.mjs">brand-check.mjs</a></p>
       </article>
       <article>
         <h3>2. Photography that follows the photo rules</h3>
         <p>The hero brief comes straight from the brand: the real world in motion, one sharp subject, a chartreuse signal box as the only saturated color, human scale inside a big system. I generated it in Google Flow as a stand-in. The prompt is written to double as a shot list for a real shoot at a customer pharmacy, because Nash is "fascinatingly real."</p>
-        <p class="made-file">flow/FLOW_PROMPTS_01.md · FLOW_PROMPTS_02.md · TAKES.md</p>
+        <p class="made-file"><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/FLOW_PROMPTS_01.md">FLOW_PROMPTS_01.md</a> · <a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/FLOW_PROMPTS_02.md">FLOW_PROMPTS_02.md</a> · <a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/TAKES.md">TAKES.md</a></p>
       </article>
       <article>
         <h3>3. Materiality, made in Blender</h3>
-        <p>The cold-chain case is scripted in Blender: clear and frosted perspex, aluminum, amber glass. It renders in two states, everyday and "Nash acted," and turns as you scroll. Apart from the signal box in the footage, chartreuse appears at one moment on this page: when Nash reroutes the Rx. Even the eyebrow labels stay blue, so the flare means something when it fires.</p>
-        <p class="made-file">blender/build_rx_case.py</p>
+        <p>The cold-chain case is scripted in Blender: clear and frosted acrylic, aluminum, amber glass. It renders in two states, everyday and "Nash acted," and turns as you scroll. Apart from the signal box in the footage and Nash's own page in the screenshot above, chartreuse appears at one moment on this page: when Nash reroutes the Rx. Even the eyebrow labels stay blue, so the flare means something when it fires.</p>
+        <p class="made-file"><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/blender/build_rx_case.py">build_rx_case.py</a></p>
       </article>
+    </div>
+    <div class="made-actions">
+      <a class="aurora-btn" href="how-i-made-it.html"><span>How I made it</span></a>
+      <a class="ghost-btn" href="media/Ron-Green-Nash-work-sample-how-I-made-it.pdf">One-page PDF <span aria-hidden="true">↓</span></a>
     </div>
   </section>
 </main>

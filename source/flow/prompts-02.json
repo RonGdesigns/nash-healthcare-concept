@@ -1,0 +1,38 @@
+{
+ "batch": "02",
+ "project": "nash-work-sample",
+ "prompts": [
+  {
+   "n": 1,
+   "file": "nash-rx-hero-desktop-v2.png",
+   "format": "16:9 image",
+   "note": "",
+   "prompt": "Photograph, 16:9, normal shutter speed, everything crisp. A wide city\ncrosswalk at night just after rain, wet asphalt reflecting streetlights,\nbrick apartment buildings and a lit corner pharmacy window far across the\nstreet on the left, softly out of focus. On the right third of the frame, a\ndelivery courier waits at the curb on an electric bike, one foot down,\nfacing left, dark navy helmet and dark technical jacket, face mostly hidden,\ncalm and still. On the bike's rear rack is a square insulated delivery box\nin matte chartreuse (#C9FF00), plain on every side, with no lettering, no\nlogo and no stickers, the only saturated color in the image. The courier is\nabout one-third of the frame's height, so the street feels big around them.\nAcross the street, far behind the courier, a few cars are seen from the\nside. No headlights point toward the camera. The left two-thirds of the\nframe is calm and dark: wet road, crosswalk stripes, distant buildings.\nCamera on a tripod at eye level, 35mm lens. Grade: cool, low-key, deep navy\nshadows, no orange cast. No light trails, no long-exposure streaks, no lens\nflare, no bloom, no headlight glare, no text, no signs with legible words,\nno logos, no watermarks, no other chartreuse or yellow-green anywhere, no\nwarped wheels or hands.",
+   "takes": 2
+  },
+  {
+   "n": 2,
+   "file": "nash-rx-hero-mobile-v2.png",
+   "format": "9:16 image",
+   "note": "",
+   "prompt": "Photograph, 9:16 vertical, normal shutter speed, everything crisp. A narrow\ncity street at night after rain, seen from behind and slightly low, wet\nasphalt reflecting streetlights, tall brick apartment buildings rising on\nboth sides into a dark sky. In the lower third of the frame, centered, a\ndelivery courier waits at a red light on an electric bike, one foot down,\nseen from behind, dark navy helmet and dark technical jacket, still and\ncalm. On the bike's rear rack is a square insulated delivery box in matte\nchartreuse (#C9FF00), plain on every side, with no lettering, no logo and no\nstickers, the only saturated color in the image. Far down the street, cars\ncross the intersection from the side. Their taillights and side lights are\nsmall and soft, and no headlights point at the camera. The top half of the\nframe is dark sky and building silhouettes, calm and uncluttered. Camera on\na tripod, 28mm lens. Grade: cool, low-key, deep navy shadows, no orange\ncast. No light trails, no long-exposure streaks, no lens flare, no bloom, no\nheadlight glare, no text, no signs with legible words, no logos, no\nwatermarks, no other chartreuse or yellow-green anywhere, no warped wheels\nor hands.",
+   "takes": 2
+  },
+  {
+   "n": 3,
+   "file": "nash-rx-hero-desktop-v2-loop.mp4",
+   "format": "16:9 video, 8 seconds",
+   "note": "In Flow, use **Frames to Video**:\n- **Start frame:** your best take of image 1.\n- **End frame:** the same image.",
+   "prompt": "Locked-off tripod shot, 8 seconds. The courier waits at the curb on the\nbike and stays still and sharp the whole time, with only a slight breath and\na small turn of the head. The chartreuse box does not move. Behind them,\nacross the street, cars glide past from side to side at an even pace, with\nsoft reflections moving across the wet road. Light rain falls through the\nstreetlight. The camera never moves. No headlights point at the camera, no\nglare, no flare, no bloom, no light streaks, no cars or people passing in\nfront of the courier, no cuts, no zoom, no text, no logos, no change in\ncolor grade. The last frame matches the first frame exactly.",
+   "takes": 2
+  },
+  {
+   "n": 4,
+   "file": "nash-rx-hero-mobile-v2-loop.mp4",
+   "format": "9:16 video, 8 seconds",
+   "note": "In Flow, use **Frames to Video**:\n- **Start frame:** your best take of image 2.\n- **End frame:** the same image.",
+   "prompt": "Locked-off tripod shot, 8 seconds, vertical. The courier waits at the red\nlight on the bike, seen from behind, and stays still and sharp the whole\ntime, with only a slight breath. The chartreuse box does not move. Far down\nthe street, cars cross the intersection from side to side at an even pace,\nwith soft reflections moving on the wet road. Light rain falls through the\nstreetlights. The camera never moves and the top half stays dark and calm.\nNo headlights point at the camera, no glare, no flare, no bloom, no light\nstreaks, nothing passes in front of the courier, no cuts, no zoom, no text,\nno logos, no change in color grade. The last frame matches the first frame\nexactly.",
+   "takes": 2
+  }
+ ]
+}

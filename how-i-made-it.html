@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<title>How I made it · Nash healthcare concept by Ron Green</title>
+<meta name="description" content="How I used AI to extend the Nash brand: a brand skill and checker, Google Flow footage from the photo rules, a scripted Blender case, and a reviewed page. Work sample by Ron Green; not affiliated with Nash.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="How I made it: the Nash healthcare concept">
+<meta property="og:description" content="A brand skill and checker, footage from the photo rules, a scripted Blender case, and a reviewed page. Work sample by Ron Green; not affiliated with Nash.">
+<meta property="og:url" content="https://rongdesigns.github.io/nash-healthcare-concept/how-i-made-it.html">
+<meta property="og:image" content="https://rongdesigns.github.io/nash-healthcare-concept/assets/process/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400;500&family=Host+Grotesk:wght@300..700&family=Instrument+Serif&display=swap">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<p class="concept-flag"><span>Concept work sample by Ron Green · <a href="index.html">See the concept page</a></span> <span>Not affiliated with Nash</span></p>
+
+<main class="doc">
+  <header class="doc-head">
+    <p class="eyebrow">How I made it</p>
+    <h1>Using AI to extend the Nash brand, one page from start to finish</h1>
+    <p class="doc-lede">The brief: take something from nash.ai and make it better with AI. I picked nash.ai/healthcare. Its copy is sharp, but it tells a cold-chain story with a still photo and a static timeline, while the brand page defines three ideas made for exactly that story: photography in motion, materiality, and the Jolt for the moment Nash acts. So I kept the copy and rebuilt the hero and custody chain around them.</p>
+    <div class="doc-actions">
+      <a class="aurora-btn" href="index.html"><span>See the concept page</span></a>
+      <a class="ghost-btn" href="media/Ron-Green-Nash-work-sample-how-I-made-it.pdf">One-page PDF <span aria-hidden="true">↓</span></a>
+    </div>
+  </header>
+
+  <section class="doc-section" aria-labelledby="answer-title">
+    <h2 id="answer-title">How I'd use AI to extend and scale the brand</h2>
+    <ul class="answer">
+      <li><strong>Make the brand something an agent can follow.</strong> I rewrote nash.ai/brand as a skill file with tokens, the chartreuse rule, the Jolt spec, and prompt templates for photography, video and illustration. Any designer, marketer or agent starts from the same rules.</li>
+      <li><strong>Enforce the hard rules in code.</strong> A small checker fails a build that breaks them. Volume is where brands drift, so the rules have to hold without a person checking every file.</li>
+      <li><strong>Use generation to move fast, then check every output.</strong> I generated the footage and the 3D case, inspected them frame by frame, and fixed what was wrong. The lessons went back into the skill so the next run starts better.</li>
+    </ul>
+  </section>
+
+  <section class="doc-section" aria-labelledby="before-title">
+    <h2 id="before-title">Before and after</h2>
+    <div class="pair">
+      <figure><img src="assets/process/before.jpg" alt="The current nash.ai healthcare page: headline on the left, a still photo of pill bottles in a box on the right" width="1440" height="660" loading="lazy"><figcaption>nash.ai/healthcare today</figcaption></figure>
+      <figure><img src="assets/process/after.jpg" alt="The concept hero: the same headline over footage of a courier waiting at a night crosswalk with a chartreuse Rx box, and a live delivery readout" width="1440" height="660" loading="lazy"><figcaption>This concept: same copy, footage, a live readout</figcaption></figure>
+    </div>
+    <p class="doc-note">Below the hero, the static timeline becomes a scrolling custody chain. A 3D cold-chain case turns as you scroll, a readout tracks the cooler, and at 11:41 Nash reassigns the Rx. That is the only moment the page fires the Jolt and shows chartreuse outside the footage.</p>
+  </section>
+
+  <section class="doc-section" aria-labelledby="skill-title">
+    <h2 id="skill-title">The brand as rules an agent follows</h2>
+    <div class="doc-cols">
+      <div class="doc-text">
+        <p>Claude Code reads the skill before it writes a line of Nash code. It covers color, type, space, motion, photography, illustration, materiality and voice, and ends with a checklist for calling work finished.</p>
+        <p>The checker enforces what can be checked: chartreuse never in body text, stats, tables or hovers; no color or font outside the system; the Jolt never loops or runs long. I planted 7 problems in a test file and it caught all 7. Both pages of this site pass it.</p>
+        <p>I added two rules from the brand's own principles. The illustration series uses public-domain art only. Generated photos are labeled as concept stand-ins, because Nash is "fascinatingly real."</p>
+      </div>
+      <ul class="files" aria-label="Source files">
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/SKILL.md">SKILL.md</a><span>the brand as rules, with prompt templates</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/tokens.css">tokens.css</a><span>color, type, space and motion tokens</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/brand-skill/nash-brand/brand-check.mjs">brand-check.mjs</a><span>the checker, zero dependencies</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="doc-section" aria-labelledby="photo-title">
+    <h2 id="photo-title">Footage from the brand's photo rules</h2>
+    <div class="doc-cols">
+      <div class="doc-text">
+        <p>The hero prompt comes straight from the photography template: a wet street at night, one courier sharp, and a chartreuse insulated Rx box as the only saturated color. Desktop and phone get separate compositions so the copy always sits on calm space. I ran it in Google Flow, two takes per prompt.</p>
+        <p>Batch 1 failed in a useful way. The long-exposure still turned into headlights sweeping across the headline, and the tracking camera never came back to its first frame, so the loop jumped. I checked every take frame by frame, measured the seams, and rewrote the prompts: normal shutter, locked camera, the same first and last frame. Batch 2 loops cleanly, and both rules are now in the skill. The final footage is Flow's 1080p upscale.</p>
+        <p>Each prompt doubles as a shot list for a real shoot at a customer pharmacy.</p>
+      </div>
+      <ul class="files" aria-label="Source files">
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/FLOW_PROMPTS_01.md">FLOW_PROMPTS_01.md</a><span>batch 1 prompts</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/FLOW_PROMPTS_02.md">FLOW_PROMPTS_02.md</a><span>the rewrite</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/flow/TAKES.md">TAKES.md</a><span>every take, the picks and the measurements</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/tools/make_loop.sh">make_loop.sh</a><span>trims and loops a clip</span></li>
+      </ul>
+    </div>
+    <div class="pair">
+      <figure><img src="assets/process/flow-v1.jpg" alt="Batch 1 frame: headlight glare streaks across the left of the frame" width="640" height="360" loading="lazy"><figcaption>Batch 1: headlight glare across the headline area</figcaption></figure>
+      <figure><img src="assets/process/flow-v2.jpg" alt="Batch 2 frame: the courier waits at a crosswalk, clean left side for the copy" width="640" height="360" loading="lazy"><figcaption>Batch 2: locked camera, loops cleanly</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="doc-section" aria-labelledby="case-title">
+    <h2 id="case-title">Materiality, made in Blender</h2>
+    <div class="doc-cols">
+      <div class="doc-text">
+        <p>The cold-chain case is a script, not a hand-built model, so it rebuilds in minutes: clear and frosted acrylic, aluminum, amber vials, cold packs and an LED temperature bar. It renders as two 72-frame turntables, everyday and "Nash acted," and the page scrubs them with scroll.</p>
+        <p>The first render looked ashy, with everything inside washed to gray. I tested one variable at a time (the shell, the denoiser, the roughness, the film setting) and found the cause: the camera never sees the shadow-catching floor, but the acrylic was reflecting it as a lit white sheet. An ink floor, light passing through the acrylic, white key lights and Nash blue-300 gel packs fixed it.</p>
+      </div>
+      <ul class="files" aria-label="Source files">
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/blender/build_rx_case.py">build_rx_case.py</a><span>the whole case and its lighting</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/tools/convert_frames.py">convert_frames.py</a><span>frames to 36 KB WebP</span></li>
+      </ul>
+    </div>
+    <figure class="wide"><img src="assets/process/case-ashy-fix.jpg" alt="The case before and after the fix: left, contents washed gray behind a white haze; right, a white carton with a navy band and amber vials with navy caps, clearly visible" width="1200" height="452" loading="lazy"><figcaption>First render, left. After the fix, right.</figcaption></figure>
+    <figure class="wide"><img src="assets/process/case-states.jpg" alt="The case in its everyday state with blue LEDs, and in the Nash acted state with chartreuse LEDs and lid line" width="850" height="288" loading="lazy"><figcaption>Everyday state, left. Nash acted, right.</figcaption></figure>
+  </section>
+
+  <section class="doc-section" aria-labelledby="page-title">
+    <h2 id="page-title">The page, and how I reviewed it</h2>
+    <div class="doc-cols">
+      <div class="doc-text">
+        <p>Plain HTML, CSS and JavaScript. The Jolt follows the brand spec: 550 ms, easeOutQuint, a 3 px red and blue split with a chartreuse halo, played once. An SVG filter traces only the solid case, so its shadow doesn't tint.</p>
+        <p>Every pass was checked on real renders, not on the code: desktop, phone and reduced-motion screenshots, console errors, missing files, and a frame-by-frame recording of the Jolt. It works on phones, reduced motion gets end states instead of the split, and animation pauses offscreen.</p>
+      </div>
+      <ul class="files" aria-label="Source files">
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/tools/review.py">review.py</a><span>screenshot passes</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/tools/record_scroll.py">record_scroll.py</a><span>the scroll recordings below</span></li>
+        <li><a href="https://github.com/RonGdesigns/nash-healthcare-concept/blob/main/source/docs/WORKFLOW.md">WORKFLOW.md</a><span>the full write-up</span></li>
+      </ul>
+    </div>
+    <div class="videos">
+      <figure><video controls playsinline preload="none" poster="media/nash-healthcare-concept-desktop.jpg" src="media/nash-healthcare-concept-desktop.mp4" width="1920" height="1080"></video><figcaption>Desktop scroll-through, 36 seconds</figcaption></figure>
+      <figure><video controls playsinline preload="none" poster="media/nash-healthcare-concept-phone.jpg" src="media/nash-healthcare-concept-phone.mp4" width="780" height="1688"></video><figcaption>Phone</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="doc-section" aria-labelledby="next-title">
+    <h2 id="next-title">What I'd do next with the team</h2>
+    <ul class="answer">
+      <li>Run the skill across the other industry pages, and make the checker a CI step.</li>
+      <li>Shoot real footage from the prompts at a customer pharmacy, and replace the stand-ins.</li>
+      <li>Start the public-domain illustration series for the eight industry cards.</li>
+    </ul>
+  </section>
+
+  <footer class="doc-foot">
+    <p><strong>Tools:</strong> Claude Code for the page, the skill and the checker. Google Flow for the footage. Blender 5.2 (Cycles) for the case. Playwright and ffmpeg for review.</p>
+    <p>All source: <a href="https://github.com/RonGdesigns/nash-healthcare-concept/tree/main/source">github.com/RonGdesigns/nash-healthcare-concept</a></p>
+    <p>Ron Green · concept work sample, not affiliated with Nash. Generated footage and renders are concept stand-ins.</p>
+  </footer>
+</main>
+</body>
+</html>
